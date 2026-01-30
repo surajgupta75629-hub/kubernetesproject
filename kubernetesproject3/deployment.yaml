@@ -1,0 +1,9 @@
+spec:
+  containers:
+  - name: nginx
+    env:
+    - name: CONFIG_KEY
+      valueFrom:
+        configMapKeyRef:
+          name: app-config
+          key: config.key

@@ -1,0 +1,9 @@
+step 1: create deployment.yml file
+step 2: create service.yml file
+step 3: apply
+kubectl apply -f deployment.yml
+kubectl apply -f service.yml
+step 4: autoscale 
+kubectl autoscale deployment nginx-deployment --cpu-percent=50 --min=1 --max=5
+step 5: verify
+kubectl get hpa

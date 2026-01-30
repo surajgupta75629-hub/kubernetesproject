@@ -1,0 +1,8 @@
+Step 1: create deployment.yml file
+Step 2: create service.yml file
+Step 3: apply 
+	kubectl apply -f deployment.yml
+	kubectl apply -f service.yml
+Step 4: verify
+	kubectl get pods
+	kubectl get services

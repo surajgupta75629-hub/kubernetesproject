@@ -1,0 +1,6 @@
+1. Create a deployment
+2. Apply the deployment
+	kubectl apply-f nginx-deployment.yaml
+3. Expose via clusterIP service
+4.Apply the service
+	kubectl apply -f nginx-service.yaml

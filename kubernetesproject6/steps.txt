@@ -1,0 +1,5 @@
+step 1: create deployment.yml
+step 2: apply
+kubectl apply -f deployment.yml
+step 3:  get deployments
+kubectl get deployments
